@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "Browser Tabs for Zotero",
+  "version": "0.1.2",
+  "description": "Open web pages in native Zotero tabs.",
+  "author": "Local Zotero Plugin",
+  "icons": {
+    "48": "icons/logo-48.png",
+    "96": "icons/logo-96.png"
+  },
+  "applications": {
+    "zotero": {
+      "id": "browser-tabs@local.zotero",
+      "strict_min_version": "9.0",
+      "strict_max_version": "9.*",
+      "update_url": "https://github.com/local/zotero-browser-tabs/releases/download/release/update.json"
+    }
+  }
+}
